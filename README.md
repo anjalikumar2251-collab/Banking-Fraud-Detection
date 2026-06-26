@@ -144,11 +144,11 @@ sqlite3 data/processed/fraud_detection.db
 .read sql/04_ai_model_evaluation_concepts.sql
 ```
 
-## How I Would Explain This Project
+## Project Summary
 
-> My main skill is SQL. I used this project to analyze credit card fraud data and understand how fraud detection connects with AI systems. I did not claim to build a production ML model. Instead, I focused on the analyst side: finding fraud patterns, understanding class imbalance, and using SQL to explain model evaluation concepts like precision, recall, false positives, false negatives, and threshold trade-offs.
+> This project demonstrates how SQL can be used to analyze credit card transaction data, identify fraud patterns, and support fraud detection workflows. Rather than building a machine learning model, the focus was on exploratory data analysis, data quality validation, fraud risk segmentation, and understanding model evaluation metrics such as precision, recall, false positives, false negatives, and threshold trade-offs from a business analyst's perspective
 
-## Resume Bullet Options
+## Project Highlights
 
 - Analyzed 284K credit card transactions using SQL to identify fraud patterns in a highly imbalanced dataset with a `0.1727%` fraud rate.
 - Built SQL-based fraud risk segments and evaluated business trade-offs using precision, recall, false positives, and false negatives.
