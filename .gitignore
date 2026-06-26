@@ -1,0 +1,8 @@
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.sqlite
+*.db
+*.sqlite
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
