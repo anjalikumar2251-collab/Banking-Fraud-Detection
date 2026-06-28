@@ -61,7 +61,7 @@ credit-card-fraud-detection-sql-ai/
 │       └── fraud_detection.db
 │
 ├── docs/
-│   └── interview_justification.md
+│   └── project summary.md
 │
 ├── reports/
 │   └── fraud_insights_report.md
